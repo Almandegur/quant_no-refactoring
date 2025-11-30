@@ -1,0 +1,16 @@
+{
+  "stop_time": 10e12,
+  "nodes": {
+    "alice": {"type": "player", "fidelity": 1.0},
+    "middle": {"type": "player", "fidelity": 1.0},
+    "bob": {"type": "player", "fidelity": 1.0},
+    "bsm_left": {"type": "bsm", "efficiency": 1.0},
+    "bsm_right": {"type": "bsm", "efficiency": 1.0}
+  },
+  "links": [
+    {"from": "alice", "to": "bsm_left", "distance": 1000},
+    {"from": "middle", "to": "bsm_left", "distance": 1000},
+    {"from": "middle", "to": "bsm_right", "distance": 1000},
+    {"from": "bob", "to": "bsm_right", "distance": 1000}
+  ]
+}

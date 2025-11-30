@@ -1,0 +1,7 @@
+{
+  "stop_time": 1e12,
+  "nodes": {
+    "alice": {"type": "player", "fidelity": 1.5}
+  },
+  "links": []
+}

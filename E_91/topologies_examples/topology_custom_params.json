@@ -1,0 +1,12 @@
+{
+  "stop_time": 1e12,
+  "nodes": {
+    "alice": {"type": "player", "fidelity": 0.95, "efficiency": 1.0},
+    "bob": {"type": "player", "fidelity": 0.90, "efficiency": 1.0},
+    "bsm": {"type": "bsm", "efficiency": 0.98}
+  },
+  "links": [
+    {"from": "alice", "to": "bsm", "distance": 1500},
+    {"from": "bob", "to": "bsm", "distance": 2000}
+  ]
+}

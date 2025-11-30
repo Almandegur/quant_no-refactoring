@@ -1,0 +1,19 @@
+{
+  "stop_time": 10e12,
+  "nodes": {
+    "sender_1": {"type": "player", "fidelity": 1.0},
+    "sender_2": {"type": "player", "fidelity": 1.0},
+    "receiver_1": {"type": "player", "fidelity": 1.0},
+    "receiver_2": {"type": "player", "fidelity": 1.0},
+    "bsm_s1_s2": {"type": "bsm", "efficiency": 1.0},
+    "bsm_r1_r2": {"type": "bsm", "efficiency": 1.0}
+  },
+  "links": [
+    {"from": "sender_1", "to": "bsm_s1_s2", "distance": 500},
+    {"from": "sender_2", "to": "bsm_s1_s2", "distance": 500},
+    {"from": "receiver_1", "to": "bsm_r1_r2", "distance": 500},
+    {"from": "receiver_2", "to": "bsm_r1_r2", "distance": 500},
+    {"from": "sender_1", "to": "receiver_1", "distance": 1000},
+    {"from": "sender_2", "to": "receiver_2", "distance": 1000}
+  ]
+}

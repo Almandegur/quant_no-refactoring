@@ -580,7 +580,7 @@ class Game:
         for i in range(self.games):
             # Create nodes for every player and define entanglement protocol
             self.setup()
-            
+
             # Add and run the entanglement protocol to each player node
             generate_entanglement(self.a, self.b, self.ent_node)
             self.tl.init()
@@ -627,10 +627,10 @@ class Game:
         self.b.resource_manager.add_player_protocol('prot_r', 'ref')
         # # self.b.resource_manager.add_bob_protocol()
 
-        deltA = 1
-        deltB = 1
+        deltA = None
+        deltB = None
         if self.deltas != None:
-            deltA = self.deltas[0] 
+            deltA = self.deltas[0]
             deltB = self.deltas[1]
         # print(deltA,deltB)
         self.a.resource_manager.add_alice_protocol(theta1,theta2,delta = deltA,alphas =alphas_alice)
@@ -653,15 +653,15 @@ class Game:
         
         self.preset()
         
-        self.a.resource_manager.add_player_protocol('prot_r', 'ref') 
+        self.a.resource_manager.add_player_protocol('prot_r', 'ref')
         self.b.resource_manager.add_player_protocol('prot_r', 'ref')
 
-        deltA = 1
-        deltB = 1
+        deltA = None
+        deltB = None
         if self.deltas != None:
-            deltA = self.deltas[0] 
+            deltA = self.deltas[0]
             deltB = self.deltas[1]
-            
+
         self.a.resource_manager.add_alice_protocol(theta1,theta2,delta = deltA,alphas = alpha_alice)
         self.b.resource_manager.add_bob_protocol(theta3,theta4,delta = deltB,alphas = alpha_bob)
         

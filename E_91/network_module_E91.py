@@ -595,7 +595,7 @@ class Game:
                 while (mem_a.entangled_memory['node_id'] == None): 
                     generate_entanglement(self.a, self.b, self.ent_node)
                     self.a.protocols[0].start()
-                    self.b.protocols[0].start();
+                    self.b.protocols[0].start()
                     self.tl.run()
             else:
                 if (self.a.get_components_by_type('Memory')[0].entangled_memory['node_id'] != None):
